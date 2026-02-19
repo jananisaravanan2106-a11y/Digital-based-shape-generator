@@ -1,0 +1,55 @@
+* Project Title
+
+Digital Based Shape Generator
+
+* Problem Statement
+
+To design and implement a Python program that generates different digital shapes such as square, right angle triangle, pyramid, X shape, and circle using pattern printing techniques.
+
+* Objective
+
+To generate different shapes using patterns
+
+To understand nested loops
+
+To use conditional statements
+
+To improve logical thinking using pattern programming
+
+* Tools Used
+
+Python 3
+
+VS Code / IDLE
+
+* Description
+
+This project generates digital shapes based on user input.
+The user selects a shape from a menu, enters the required size, and the program prints the selected shape using star (*) patterns.
+It uses loops and conditional statements to generate various designs.
+
+* Algorithm
+
+Start the program
+
+Display menu of shapes
+
+Accept user choice
+
+Ask for size or radius
+
+Generate selected shape using loops
+
+Display output
+
+Stop the program
+
+
+ *Result
+
+The program successfully generates different digital shapes based on the user’s choice and input size.
+
+ Conclusion
+
+This project demonstrates the use of Python loops and conditional statements to generate digital patterns.
+It helps improve logical thinking and understanding of pattern programming concepts.
